@@ -1,0 +1,71 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fdf6ff;
+  height: 100vh;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-gap: 15px;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: purple;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding: 5px;
+  border-radius: 5%;
+}
+
+.box span {
+  width: 20px;
+  height: 20px;
+  background: orange;
+  margin: 2px;
+  display: inline-block;
+  border-radius: 5PX;
+}
+
+.column {
+  flex-direction: column;
+}
+
+.row-bottom {
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+.middle {
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
